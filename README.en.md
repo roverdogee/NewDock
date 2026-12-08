@@ -2,29 +2,37 @@
 
 # NewDock
 
-What I wanted to keep from HyperDock was a small part of my daily routine: hover over an app in the Dock, see which windows are open, and click the one I want. I built NewDock as a personal **vibe coding** project for Apple Silicon Macs. It’s an independent alternative for the core HyperDock features I use, with a few additions, like closing windows in Mission Control and controlling music from the Dock.
+HyperDock hadn’t had an update in years, so I tried my hand at reverse engineering it. I put that work [on GitHub](https://github.com/roverdogee/hyperdock) and, to my surprise, it even picked up a few stars.
 
-## Find a window from the Dock
+As I kept tinkering with it, I started wondering what I’d build if I let go of the original HyperDock pieces and wrote my own Dock utility from scratch. That’s how NewDock started. It’s a personal project I built with vibe coding.
 
-- **Hover to preview, click to switch.** If you have several Finder folders open, hover over Finder’s Dock icon to see a card for each window. Click a card to bring that window forward. Cards wrap into rows, and you can scroll when they no longer fit on the screen.
-- **See across Spaces.** Include windows from other desktops and full-screen Spaces, minimized windows, and windows of hidden apps. Badges identify the desktop, full-screen state, or minimized state. You can limit the list to the current desktop or show its windows first.
-- **Take a closer look.** When two documents have similar titles, select a card with the arrow keys and press Space for a full-size preview. Press it again to return to the cards. Hover-to-enlarge is also available, with separate delays for the first preview and subsequent ones.
-- **Use your preferred Dock position.** Previews follow the Dock on the bottom, left, or right, including on setups with multiple displays. The panel stays open as you move diagonally from the icon toward a card at the far end.
+NewDock brings back the parts of HyperDock I used most, especially window previews and switching, with a new interface and more settings to play with. I’ll keep working on it as I find things I want to change and hear what you think. It’ll stay free and ad-free. I hope you enjoy it.
 
-## Control windows and playback
+## Using NewDock
 
-| Where | What you can do |
-| --- | --- |
-| Preview card | Click to switch or middle-click to close. Right-click to minimize, restore, zoom, or close the window. The same menu offers app actions such as opening a new window, hiding the app, or quitting it. |
-| Dock icon | Scroll up to bring a window forward or restore it. Scroll down to minimize a visible window, or hide the app if none are visible. This gesture has its own setting. |
-| Mission Control / App Exposé | Hover over a window thumbnail and click the red close button that appears. Stay in the overview to continue sorting through other windows. |
-| Music / Spotify | Hover over the active player’s icon to see the track and artist, pause or resume playback, or skip to the previous or next track. |
+### See which windows an app has open
 
-With the panel open, use the **arrow keys** to choose a window, **Return** to switch, **Space** to toggle the full-size preview, and **Esc** to dismiss the panel. **⌘W** closes the selected window and **⌘M** minimizes or restores it. **⌘N**, **⌘H**, and **⌘Q** open a new window, hide or show the app, and quit the app, respectively.
+Say you have three Finder windows open, one for Downloads, one for Documents, and one for an external drive. Hover over Finder in the Dock and you’ll see a thumbnail for each. Click the one you want. If you have a lot of windows, the previews wrap into rows and you can scroll through them.
 
-## Appearance and preferences
+When two thumbnails look alike, pick one with the arrow keys and press Space for a full-size look. Press Space again to put it away. If you prefer the mouse, you can have previews enlarge on hover and choose how long to wait for the first one and for the next.
 
-Choose Liquid Glass (the default), Classic, Vibrant Light, or Vibrant Dark. The live preview in Appearance lets you compare card sizes, cards per row, desktop badges, and opening animations. You can also adjust the hover delay, thumbnail quality, and refresh interval. Exclude individual apps or skip the preview whenever an app has only one window.
+You can include windows on other desktops, full-screen and minimized windows, and windows belonging to hidden apps. Badges tell you which desktop a window is on and whether it’s full screen or minimized. You can put the current desktop’s windows first or show just those. Previews follow the Dock along the bottom or either side, including on an external display. The panel stays open while you move the pointer diagonally from the icon to a preview at the far end.
+
+### Tidy up a few windows
+
+- Middle-click a preview to close that window. Right-click for more options, including minimize, restore, and zoom. You can also open a new window, hide the app, or quit it from the same menu.
+- Scroll up on a Dock icon to bring a window forward or restore it. Scroll down to minimize a visible window. If none are visible, scrolling down hides the app. You can turn this gesture off in Settings.
+- In Mission Control or App Exposé, hover over a window to see a red close button. If you spot a couple of windows you’re done with, you can close them right there in the overview.
+
+If you prefer the keyboard, use the **arrow keys** to pick a window, **Return** to switch to it, and **Esc** to dismiss the previews. **⌘W** closes the selected window and **⌘M** minimizes or restores it. **⌘N** opens a new window for that app, **⌘H** hides or shows the app, and **⌘Q** quits it.
+
+### Skip a song
+
+When you’re listening in Music or Spotify, hover over the player in the Dock to see the track and artist. You can pause, resume, or skip to the previous or next track without leaving the window you’re working in.
+
+### Make it feel right for you
+
+Liquid Glass is the default, with Classic, Vibrant Light, and Vibrant Dark as alternatives. If you’d like bigger previews, fewer cards in each row, or a different opening animation, you can see how each change looks right in Appearance settings. You can also adjust the hover delay, thumbnail quality, and refresh interval. If previews get in the way for a particular app, you can exclude it or have NewDock skip apps with just one window.
 
 ## Installation
 
