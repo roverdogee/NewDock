@@ -1,4 +1,4 @@
-[简体中文](README.md) · **English**
+[简体中文](README.md) · [繁體中文](docs/README.zh-Hant.md) · **English** · [日本語](docs/README.ja.md) · [Español](docs/README.es.md) · [Português](docs/README.pt.md) · [Français](docs/README.fr.md) · [Deutsch](docs/README.de.md)
 
 # NewDock
 
@@ -36,15 +36,17 @@ When you’re listening in Music or Spotify, hover over the player in the Dock t
 
 Liquid Glass is the default, with Classic, Vibrant Light, and Vibrant Dark as alternatives. If you’d like bigger previews, fewer cards in each row, or a different opening animation, you can see how each change looks right in Appearance settings. You can also adjust the hover delay, thumbnail quality, and refresh interval. If previews get in the way for a particular app, you can exclude it or have NewDock skip apps with just one window.
 
+NewDock follows your system language. You can switch to any of the eight supported languages in Settings → About → Language. The change takes effect immediately. [Read the changelog](CHANGELOG.en.md)
+
 ## Installation
 
-Requires an **Apple Silicon (M-series) Mac running macOS 26 or later**. [Download NewDock 0.7.2 (DMG)](https://github.com/roverdogee/NewDock/releases/download/v0.7.2/NewDock-0.7.2-macOS-arm64.dmg)
+Requires an **Apple Silicon (M-series) Mac running macOS 26 or later**. [Download NewDock 0.7.3 (DMG)](https://github.com/roverdogee/NewDock/releases/download/v0.7.3/NewDock-0.7.3-macOS-arm64.dmg)
 
 1. If you’re upgrading, quit NewDock from its menu bar icon.
 2. Open the DMG and drag **NewDock.app** onto **Applications** in the same window. Choose **Replace** when upgrading.
 3. Eject the DMG and open NewDock from Applications. The welcome window opens on first launch. You can return to Settings from the menu bar icon.
 
-The app inside the disk image is signed with **HAO WANG**’s Developer ID and notarized by Apple. [Release page and SHA-256 checksum](https://github.com/roverdogee/NewDock/releases/tag/v0.7.2)
+The app inside the disk image is signed with **HAO WANG**’s Developer ID and notarized by Apple. [Release page and SHA-256 checksum](https://github.com/roverdogee/NewDock/releases/tag/v0.7.3)
 
 ## Permissions
 

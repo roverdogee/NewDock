@@ -1,4 +1,4 @@
-**简体中文** · [English](README.en.md)
+**简体中文** · [繁體中文](docs/README.zh-Hant.md) · [English](README.en.md) · [日本語](docs/README.ja.md) · [Español](docs/README.es.md) · [Português](docs/README.pt.md) · [Français](docs/README.fr.md) · [Deutsch](docs/README.de.md)
 
 # NewDock
 
@@ -36,15 +36,17 @@ NewDock 实现了 HyperDock 里我常用的窗口预览和切换，也重新做�
 
 默认外观是 Liquid Glass，还可以换成经典样式、浅色毛玻璃或深色毛玻璃。想让预览大一点、一行少放几张，或者换个弹出动画，可以在外观设置里边调边看。预览出现的速度、缩略图画质和刷新间隔也能改。要是觉得某些 App 没必要弹预览，可以单独排除它们，也可以让只有一个窗口的 App 直接跳过。
 
+NewDock 默认跟随系统语言。想单独换一种，可以到「设置 → 关于 → 语言」里选，切换后立即生效。[查看更新日志](CHANGELOG.md)
+
 ## 安装与升级
 
-适用于 **Apple Silicon（M 系列）Mac，macOS 26 或更高版本**。[下载 NewDock 0.7.2（DMG）](https://github.com/roverdogee/NewDock/releases/download/v0.7.2/NewDock-0.7.2-macOS-arm64.dmg)
+适用于 **Apple Silicon（M 系列）Mac，macOS 26 或更高版本**。[下载 NewDock 0.7.3（DMG）](https://github.com/roverdogee/NewDock/releases/download/v0.7.3/NewDock-0.7.3-macOS-arm64.dmg)
 
 1. 升级前，从菜单栏退出正在运行的 NewDock。
 2. 打开 DMG，将 **NewDock.app** 拖到同一窗口的 **Applications（应用程序）**。升级时选择「替换」。
 3. 推出 DMG，从「应用程序」打开 NewDock。首次启动会显示欢迎窗口，之后可从菜单栏的 NewDock 图标进入设置。
 
-镜像内的 NewDock.app 已由 **HAO WANG** 使用 Developer ID 签名，并通过 Apple 公证。[发布页与 SHA-256 校验值](https://github.com/roverdogee/NewDock/releases/tag/v0.7.2)
+镜像内的 NewDock.app 已由 **HAO WANG** 使用 Developer ID 签名，并通过 Apple 公证。[发布页与 SHA-256 校验值](https://github.com/roverdogee/NewDock/releases/tag/v0.7.3)
 
 ## 首次授权
 
