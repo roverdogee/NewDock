@@ -6,7 +6,9 @@ HyperDock hadn’t had an update in years, so I tried my hand at reverse enginee
 
 As I kept tinkering with it, I started wondering what I’d build if I let go of the original HyperDock pieces and wrote my own Dock utility from scratch. That’s how NewDock started. It’s a personal project I built with vibe coding.
 
-NewDock brings back the parts of HyperDock I used most, especially window previews and switching, with a new interface and more settings to play with. I’ll keep working on it as I find things I want to change and hear what you think. It’ll stay free and ad-free. I hope you enjoy it.
+NewDock brings back the parts of HyperDock I used most, especially window previews and switching, with a new interface and more settings to play with.
+
+I’ll keep updating NewDock as I find things I’d like to change and hear what you think. It’ll stay free and ad-free. For now, I’m only sharing the installer here and keeping the source code private. I haven’t decided whether I’ll open source it someday. Either way, I hope you enjoy using it.
 
 ## Using NewDock
 
