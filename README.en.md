@@ -46,7 +46,7 @@ Requires an **Apple Silicon (M-series) Mac running macOS 26 or later**. [Downloa
 2. Open the DMG and drag **NewDock.app** onto **Applications** in the same window. Choose **Replace** when upgrading.
 3. Eject the DMG and open NewDock from Applications. The welcome window opens on first launch. You can return to Settings from the menu bar icon.
 
-The app inside the disk image is signed with **HAO WANG**’s Developer ID and notarized by Apple. [Release page and SHA-256 checksum](https://github.com/roverdogee/NewDock/releases/tag/v0.7.3)
+NewDock.app in the disk image is signed with a Developer ID certificate and notarized by Apple. [Release page and SHA-256 checksum](https://github.com/roverdogee/NewDock/releases/tag/v0.7.3)
 
 ## Permissions
 
