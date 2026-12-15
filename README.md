@@ -40,13 +40,13 @@ NewDock 默认跟随系统语言。想单独换一种，可以到「设置 → �
 
 ## 安装与升级
 
-适用于 **Apple Silicon（M 系列）Mac，macOS 26 或更高版本**。[下载 NewDock 0.7.3（DMG）](https://github.com/roverdogee/NewDock/releases/download/v0.7.3/NewDock-0.7.3-macOS-arm64.dmg)
+适用于 **Apple Silicon（M 系列）Mac，macOS 26 或更高版本**。[下载 NewDock 0.7.5（DMG）](https://github.com/roverdogee/NewDock/releases/download/v0.7.5/NewDock-0.7.5-macOS-arm64.dmg)
 
 1. 升级前，从菜单栏退出正在运行的 NewDock。
 2. 打开 DMG，将 **NewDock.app** 拖到同一窗口的 **Applications（应用程序）**。升级时选择「替换」。
 3. 推出 DMG，从「应用程序」打开 NewDock。首次启动会显示欢迎窗口，之后可从菜单栏的 NewDock 图标进入设置。
 
-镜像内的 NewDock.app 已使用 Developer ID 签名，并通过 Apple 公证。[发布页与 SHA-256 校验值](https://github.com/roverdogee/NewDock/releases/tag/v0.7.3)
+镜像内的 NewDock.app 已使用 Developer ID 签名，并通过 Apple 公证。[发布页与 SHA-256 校验值](https://github.com/roverdogee/NewDock/releases/tag/v0.7.5)
 
 ## 首次授权
 

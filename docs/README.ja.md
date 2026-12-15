@@ -8,7 +8,7 @@
 
 <p align="center">
   <strong>Apple Silicon と最新 macOS 向けに作られたネイティブ Dock ウインドウプレビュー＆操作ユーティリティ</strong><br />
-  <sub>Version 0.7.3 · macOS 26+ · Swift 6 · SwiftUI + AppKit</sub>
+  <sub>Version 0.7.5 · macOS 26+ · Swift 6 · SwiftUI + AppKit</sub>
 </p>
 
 <p align="center">

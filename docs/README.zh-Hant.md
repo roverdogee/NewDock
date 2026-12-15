@@ -8,7 +8,7 @@
 
 <p align="center">
   <strong>專為 Apple Silicon 與現代 macOS 打造的原生 Dock 視窗預覽與快捷管理工具</strong><br />
-  <sub>Version 0.7.3 · macOS 26+ · Swift 6 · SwiftUI + AppKit</sub>
+  <sub>Version 0.7.5 · macOS 26+ · Swift 6 · SwiftUI + AppKit</sub>
 </p>
 
 <p align="center">

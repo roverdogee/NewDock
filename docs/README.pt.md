@@ -8,7 +8,7 @@
 
 <p align="center">
   <strong>Utilitário nativo de pré-visualização e controle rápido de janelas no Dock para Apple Silicon e macOS</strong><br />
-  <sub>Version 0.7.3 · macOS 26+ · Swift 6 · SwiftUI + AppKit</sub>
+  <sub>Version 0.7.5 · macOS 26+ · Swift 6 · SwiftUI + AppKit</sub>
 </p>
 
 <p align="center">

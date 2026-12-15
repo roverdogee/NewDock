@@ -8,7 +8,7 @@
 
 <p align="center">
   <strong>Natives Dock-Fenstervorschau- und Schnellsteuerungs-Tool für Apple Silicon und macOS</strong><br />
-  <sub>Version 0.7.3 · macOS 26+ · Swift 6 · SwiftUI + AppKit</sub>
+  <sub>Version 0.7.5 · macOS 26+ · Swift 6 · SwiftUI + AppKit</sub>
 </p>
 
 <p align="center">

@@ -40,13 +40,13 @@ NewDock follows your system language. You can switch to any of the eight support
 
 ## Installation
 
-Requires an **Apple Silicon (M-series) Mac running macOS 26 or later**. [Download NewDock 0.7.3 (DMG)](https://github.com/roverdogee/NewDock/releases/download/v0.7.3/NewDock-0.7.3-macOS-arm64.dmg)
+Requires an **Apple Silicon (M-series) Mac running macOS 26 or later**. [Download NewDock 0.7.5 (DMG)](https://github.com/roverdogee/NewDock/releases/download/v0.7.5/NewDock-0.7.5-macOS-arm64.dmg)
 
 1. If you’re upgrading, quit NewDock from its menu bar icon.
 2. Open the DMG and drag **NewDock.app** onto **Applications** in the same window. Choose **Replace** when upgrading.
 3. Eject the DMG and open NewDock from Applications. The welcome window opens on first launch. You can return to Settings from the menu bar icon.
 
-NewDock.app in the disk image is signed with a Developer ID certificate and notarized by Apple. [Release page and SHA-256 checksum](https://github.com/roverdogee/NewDock/releases/tag/v0.7.3)
+NewDock.app in the disk image is signed with a Developer ID certificate and notarized by Apple. [Release page and SHA-256 checksum](https://github.com/roverdogee/NewDock/releases/tag/v0.7.5)
 
 ## Permissions
 
