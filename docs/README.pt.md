@@ -8,7 +8,7 @@
 
 <p align="center">
   <strong>Utilitário nativo de pré-visualização e controle rápido de janelas no Dock para Apple Silicon e macOS</strong><br />
-  <sub>Version 0.7.5 · macOS 26+ · Swift 6 · SwiftUI + AppKit</sub>
+  <sub>Version 0.7.6 · macOS 26+ · Swift 6 · SwiftUI + AppKit</sub>
 </p>
 
 <p align="center">
@@ -31,7 +31,7 @@
 - **Grade adaptativa com rolagem**: Ajusta as colunas à largura útil da tela e ativa rolagem vertical suave com rolagem automática do foco do teclado quando há muitas janelas.
 - **Pré-visualização em tamanho real (Quick Look)**: Amplia ao pausar sobre o cartão ou instantaneamente pressionando `Space`.
 - **Triângulo seguro de intenção**: Mantém balões largos abertos ao mover o cursor na diagonal em direção aos cantos; compatível com Dock inferior, esquerdo e direito em múltiplos monitores.
-- **Botão de fechar no Mission Control**: Passe o cursor sobre qualquer janela no Mission Control ou App Exposé para revelar um botão vermelho estilo macOS no canto superior esquerdo.
+- **Mission Control e App Exposé** — Passe o cursor sobre uma miniatura e clique no botão vermelho no canto superior esquerdo para fechar a janela. O NewDock usa a posição e o tamanho das miniaturas para distinguir janelas com o mesmo título.
 
 ### Controles rápidos e mídia
 - **Rolagem nos ícones do Dock**: Role sobre um ícone do Dock para trazer ou minimizar suas janelas respeitando a direção natural de cada dispositivo.

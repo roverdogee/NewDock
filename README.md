@@ -24,7 +24,7 @@ NewDock 实现了 HyperDock 里我常用的窗口预览和切换，也重新做�
 
 - 在预览上点鼠标中键就能关掉那个窗口。点右键还有最小化、还原、缩放等操作，也可以给这个 App 新开一个窗口、隐藏它或直接退出。
 - 鼠标停在 Dock 图标上，向上滚一下能把一个窗口带到前台或从最小化还原，向下滚一下会最小化一个可见窗口。如果已经没有可见窗口了，再向下滚就会隐藏这个 App。用不惯的话，可以在设置里关掉。
-- 在调度中心或 App Exposé 里，鼠标移到窗口缩略图上，会出现一个红色关闭按钮。比如一眼看到有两个窗口已经用完了，留在总览里就能把它们关掉。
+- 在调度中心或 App Exposé 里，把鼠标移到缩略图上，点击左上角的红色按钮就能关闭窗口。多个窗口同名时，NewDock 会优先根据缩略图的位置和大小来区分它们。
 
 如果更习惯用键盘，预览打开后可以用**方向键**挑窗口，按 **Return** 切过去，按 **Esc** 收起预览。**⌘W** 关闭选中的窗口，**⌘M** 最小化或还原。**⌘N、⌘H、⌘Q** 也能用，分别是为这个 App 新开窗口、隐藏或显示、退出。
 
@@ -40,13 +40,13 @@ NewDock 默认跟随系统语言。想单独换一种，可以到「设置 → �
 
 ## 安装与升级
 
-适用于 **Apple Silicon（M 系列）Mac，macOS 26 或更高版本**。[下载 NewDock 0.7.5（DMG）](https://github.com/roverdogee/NewDock/releases/download/v0.7.5/NewDock-0.7.5-macOS-arm64.dmg)
+适用于 **Apple Silicon（M 系列）Mac，macOS 26 或更高版本**。[下载 NewDock 0.7.6（DMG）](https://github.com/roverdogee/NewDock/releases/download/v0.7.6/NewDock-0.7.6-macOS-arm64.dmg)
 
 1. 升级前，从菜单栏退出正在运行的 NewDock。
 2. 打开 DMG，将 **NewDock.app** 拖到同一窗口的 **Applications（应用程序）**。升级时选择「替换」。
 3. 推出 DMG，从「应用程序」打开 NewDock。首次启动会显示欢迎窗口，之后可从菜单栏的 NewDock 图标进入设置。
 
-镜像内的 NewDock.app 已使用 Developer ID 签名，并通过 Apple 公证。[发布页与 SHA-256 校验值](https://github.com/roverdogee/NewDock/releases/tag/v0.7.5)
+镜像内的 NewDock.app 已使用 Developer ID 签名，并通过 Apple 公证。[发布页与 SHA-256 校验值](https://github.com/roverdogee/NewDock/releases/tag/v0.7.6)
 
 ## 首次授权
 

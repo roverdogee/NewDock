@@ -24,7 +24,7 @@ You can include windows on other desktops, full-screen and minimized windows, an
 
 - Middle-click a preview to close that window. Right-click for more options, including minimize, restore, and zoom. You can also open a new window, hide the app, or quit it from the same menu.
 - Scroll up on a Dock icon to bring a window forward or restore it. Scroll down to minimize a visible window. If none are visible, scrolling down hides the app. You can turn this gesture off in Settings.
-- In Mission Control or App Exposé, hover over a window to see a red close button. If you spot a couple of windows you’re done with, you can close them right there in the overview.
+- In Mission Control or App Exposé, hover over a thumbnail and click the red button in its top-left corner to close the window. NewDock uses the thumbnails’ positions and sizes to tell windows with the same title apart.
 
 If you prefer the keyboard, use the **arrow keys** to pick a window, **Return** to switch to it, and **Esc** to dismiss the previews. **⌘W** closes the selected window and **⌘M** minimizes or restores it. **⌘N** opens a new window for that app, **⌘H** hides or shows the app, and **⌘Q** quits it.
 
@@ -40,13 +40,13 @@ NewDock follows your system language. You can switch to any of the eight support
 
 ## Installation
 
-Requires an **Apple Silicon (M-series) Mac running macOS 26 or later**. [Download NewDock 0.7.5 (DMG)](https://github.com/roverdogee/NewDock/releases/download/v0.7.5/NewDock-0.7.5-macOS-arm64.dmg)
+Requires an **Apple Silicon (M-series) Mac running macOS 26 or later**. [Download NewDock 0.7.6 (DMG)](https://github.com/roverdogee/NewDock/releases/download/v0.7.6/NewDock-0.7.6-macOS-arm64.dmg)
 
 1. If you’re upgrading, quit NewDock from its menu bar icon.
 2. Open the DMG and drag **NewDock.app** onto **Applications** in the same window. Choose **Replace** when upgrading.
 3. Eject the DMG and open NewDock from Applications. The welcome window opens on first launch. You can return to Settings from the menu bar icon.
 
-NewDock.app in the disk image is signed with a Developer ID certificate and notarized by Apple. [Release page and SHA-256 checksum](https://github.com/roverdogee/NewDock/releases/tag/v0.7.5)
+NewDock.app in the disk image is signed with a Developer ID certificate and notarized by Apple. [Release page and SHA-256 checksum](https://github.com/roverdogee/NewDock/releases/tag/v0.7.6)
 
 ## Permissions
 

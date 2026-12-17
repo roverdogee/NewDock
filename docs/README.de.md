@@ -8,7 +8,7 @@
 
 <p align="center">
   <strong>Natives Dock-Fenstervorschau- und Schnellsteuerungs-Tool für Apple Silicon und macOS</strong><br />
-  <sub>Version 0.7.5 · macOS 26+ · Swift 6 · SwiftUI + AppKit</sub>
+  <sub>Version 0.7.6 · macOS 26+ · Swift 6 · SwiftUI + AppKit</sub>
 </p>
 
 <p align="center">
@@ -31,7 +31,7 @@
 - **Adaptives Mehrzeilen-Raster mit Scrollen**: Passt die Spaltenzahl automatisch an die nutzbare Bildschirmbreite an und aktiviert sanftes vertikales Scrollen samt automatischem Tastaturfokus-Nachlauf bei vielen Fenstern.
 - **Großvorschau (Quick Look)**: Vergrößert Karten nach konfigurierbarer Verweilzeit oder sofort per `Space`.
 - **Safe-Triangle-Hover-Intent**: Hält breite Vorschaublasen bei diagonalen Mausbewegungen zu äußeren Karten stabil; unterstützt Dock unten, links und rechts auch auf Multi-Monitor-Setups.
-- **Schließen-Taste in Mission Control**: Beim Überfahren einer Fenstervorschau in Mission Control oder App-Exposé erscheint oben links eine rote macOS-Schließen-Taste.
+- **Mission Control und App Exposé** — Bewege den Zeiger über eine Vorschau und klicke oben links auf die rote Taste, um das Fenster zu schließen. NewDock unterscheidet gleichnamige Fenster anhand der Position und Größe ihrer Vorschauen.
 
 ### Schnellsteuerung & Medien
 - **Scrollen auf Dock-Symbolen**: Direkt auf einem Dock-Symbol scrollen, um Fenster hervorzuholen oder zu minimieren (berücksichtigt automatisch die Scrollrichtung jedes Geräts).

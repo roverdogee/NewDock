@@ -8,6 +8,17 @@
 
 ---
 
+## v0.7.6
+
+**Build 13** · [Download and checksum](https://github.com/roverdogee/NewDock/releases/tag/v0.7.6)
+
+- **Better matching for windows with identical titles** — In Mission Control and App Exposé, NewDock now compares the live positions and sizes of windows from the same app first. This helps identify two Finder windows showing the same folder, Chrome windows with the same tab title in different profiles, and windows with no title.
+- **Close buttons on smaller thumbnails** — The minimum window width and height have dropped from 80 × 60 pt to 60 × 45 pt. More thumbnails qualify for close buttons when many windows share the screen.
+
+When positions are unavailable or too similar, NewDock still considers titles and aspect ratios. If you cannot tell two windows apart, switch to the one you want and confirm it before closing.
+
+---
+
 ## v0.7.5
 
 **Build 12** · [Download and checksum](https://github.com/roverdogee/NewDock/releases/tag/v0.7.5)

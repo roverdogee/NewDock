@@ -8,7 +8,7 @@
 
 <p align="center">
   <strong>Utilidad nativa de vista previa y control rápido de ventanas en el Dock para Apple Silicon y macOS</strong><br />
-  <sub>Version 0.7.5 · macOS 26+ · Swift 6 · SwiftUI + AppKit</sub>
+  <sub>Version 0.7.6 · macOS 26+ · Swift 6 · SwiftUI + AppKit</sub>
 </p>
 
 <p align="center">
@@ -31,7 +31,7 @@
 - **Cuadrícula adaptativa con desplazamiento**: Ajusta automáticamente las columnas al ancho de pantalla disponible y activa desplazamiento vertical con seguimiento de foco por teclado cuando hay muchas ventanas.
 - **Vista previa a tamaño completo (Quick Look)**: Se despliega tras una pausa al pasar el puntero o al instante pulsando `Space`.
 - **Triángulo seguro de intención**: Evita cierres accidentales al mover el puntero en diagonal hacia las esquinas de burbujas anchas; compatible con Dock inferior, izquierdo y derecho en múltiples monitores.
-- **Cierre al pasar el ratón en Mission Control**: Muestra un botón rojo estilo macOS en la esquina superior izquierda de la ventana bajo el puntero dentro de Mission Control y App Exposé.
+- **Mission Control y App Exposé** — Pasa el puntero sobre una miniatura y haz clic en el botón rojo de la esquina superior izquierda para cerrar la ventana. NewDock distingue las ventanas con el mismo título por la posición y el tamaño de sus miniaturas.
 
 ### Controles rápidos y reproducción multimedia
 - **Desplazamiento en iconos del Dock**: Desplaza sobre un icono del Dock para mostrar o minimizar sus ventanas respetando la dirección natural de cada dispositivo.

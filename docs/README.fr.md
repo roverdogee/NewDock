@@ -8,7 +8,7 @@
 
 <p align="center">
   <strong>Utilitaire natif d’aperçu de fenêtres et de contrôle rapide du Dock conçu pour Apple Silicon et macOS</strong><br />
-  <sub>Version 0.7.5 · macOS 26+ · Swift 6 · SwiftUI + AppKit</sub>
+  <sub>Version 0.7.6 · macOS 26+ · Swift 6 · SwiftUI + AppKit</sub>
 </p>
 
 <p align="center">
@@ -31,7 +31,7 @@
 - **Grille multi-lignes adaptative avec défilement** : Adapte automatiquement le nombre de colonnes à la largeur de l’écran et active le défilement vertical avec suivi du focus clavier dès que le nombre de fenêtres dépasse la hauteur disponible.
 - **Aperçu grande taille (Quick Look)** : S’agrandit après un délai de survol ou instantanément avec `Space`.
 - **Triangle sûr d’intention** : Maintient les larges bulles ouvertes lors d’un déplacement diagonal depuis le Dock ; compatible Dock en bas, à gauche ou à droite sur configurations multi-écrans.
-- **Bouton de fermeture dans Mission Control** : Survolez une vignette dans Mission Control ou App Exposé pour afficher un bouton rouge style macOS en haut à gauche et fermer la fenêtre en un clic.
+- **Mission Control et App Exposé** — Survolez une vignette et cliquez sur le bouton rouge en haut à gauche pour fermer la fenêtre. NewDock utilise la position et la taille des vignettes pour distinguer les fenêtres qui portent le même titre.
 
 ### Contrôles rapides et média
 - **Défilement sur les icônes du Dock** : Faites défiler sur une icône du Dock pour afficher ou réduire ses fenêtres (respecte automatiquement le sens de défilement de chaque périphérique).
